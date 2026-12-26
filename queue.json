@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-26",
+ "theme": "CHART OF THE WEEK",
+ "levels": {
+  "btc_support": [
+   48700,
+   46100
+  ],
+  "btc_resistance": [
+   50000,
+   50700
+  ],
+  "eth_support": [
+   1550,
+   1500
+  ],
+  "eth_resistance": [
+   1600
+  ],
+  "btc_price": 49000,
+  "eth_price": 1560
+ },
+ "shorts": {
+  "2": {
+   "file": "short2-2026-12-26.mp4",
+   "yt_title": "Bitcoin ETFs Flipped the Week Green on Christmas Eve #Shorts",
+   "yt_description": "Spot Bitcoin ETFs: -$216.6M Monday, -$77.3M Tuesday, then +$19.8M and +$281.7M on Christmas Eve. Week: +$7.6M.\nFull briefing: [paste your main video link]\nNot financial advice. #Shorts #Bitcoin #Crypto",
+   "fb_title": "Bitcoin ETFs Flipped the Week Green on Christmas Eve",
+   "fb_description": "$281.7M poured into spot Bitcoin ETFs on Christmas Eve, flipping the week green by $7.6M. Not financial advice. #Bitcoin #Crypto #CryptoNews"
+  },
+  "3": {
+   "file": "short3-2026-12-26.mp4",
+   "yt_title": "Did We Call Bitcoin's Christmas Levels? #Shorts",
+   "yt_description": "$48.8K support bent, $47.5K held, $50K broke then faded, $51.1K held. Fear & Greed: 15. Today: support $48.7K, resistance $50K.\nFull briefing: [paste your main video link]\nNot financial advice. #Shorts #Bitcoin #Crypto",
+   "fb_title": "Did We Call Bitcoin's Christmas Levels?",
+   "fb_description": "Two levels held, two broke, and Fear & Greed is still 15. Today's levels: $48.7K support, $50K resistance. Not financial advice. #Bitcoin #Crypto #CryptoNews"
+  }
+ }
+}
